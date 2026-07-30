@@ -1,0 +1,12 @@
+{
+  "redirects": [
+    {
+      "source": "/((?!api/).*)",
+      "has": [
+        { "type": "host", "value": "kanban-8x27tnc69j-sketchs-projects.vercel.app" }
+      ],
+      "destination": "https://the-kanban.vercel.app/$1",
+      "permanent": false
+    }
+  ]
+}
